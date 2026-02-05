@@ -1,0 +1,67 @@
+:root{
+  --thumb-color : rgb(10, 25, 106);
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background: url('../src/assets/fairy-forest.jpg'); */
+}
+
+.page-layout {
+  /* background: url('../src/assets/fairy-forest.jpg'); */
+  /* border: 1px solid red; */
+  width: 40rem;
+  display: flex;
+  justify-content: center;
+}
+
+
+.progress {
+  margin-top: 0.4rem;
+}
+
+.progress input {
+  /* -webkit-appearance: none; */
+  /* Override default look in WebKit browsers */
+  /* border-radius: 50%; */
+  background-color: white;
+  /* border: 1px solid black; */
+  width: 60%;
+  height: 0.1rem;
+  margin-bottom: 0rem;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  border: 1px solid black;
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background: var(--thumb-color);
+  cursor: pointer;
+}
+
+input[type=range]::-moz-range-thumb {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  border: 1px solid black;
+  background: var(--thumb-color);
+  cursor: pointer;
+}
+
+/* Styles for the thumb (IE10+) */
+input[type=range]::-ms-thumb {
+  border: 1px solid black;
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background: var(--thumb-color);
+  cursor: pointer;
+}
