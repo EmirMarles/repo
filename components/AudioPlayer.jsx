@@ -175,10 +175,8 @@ export function AudioPlayer({
                     <img src={songObject.props[3]} alt="" className="left-down" style={{"--i": 3}}/>
                     <img src={songObject.props[0]} alt="" className="right-down" style={{"--i": 0}}/>
                     {/* experiment */}
-                    {/* <img src={songObject.props[0]} alt="" className="right-down" style={{"--i": 4}}/>
-                    <img src={songObject.props[0]} alt="" className="right-down" style={{"--i": 5}}/>
-                    <img src={songObject.props[0]} alt="" className="right-down" style={{"--i": 6}}/>
-                    <img src={songObject.props[0]} alt="" className="right-down" style={{"--i": 7}}/> */}
+                    {/* <img src={songObject.props[4]} alt="" className="right-middle" style={{"--i": 4}}/> */}
+                    {/* <img src={songObject.props[5]} alt="" className="left-middle" style={{"--i": 5}}/> */}
                 </div>
             )}
         </div>

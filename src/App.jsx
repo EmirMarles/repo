@@ -16,15 +16,6 @@ function App() {
   const [currentSongUrl, setCurrentSongUrl] = useState(songs[0])
   const [background, setBackground] = useState('../src/assets/fairy-forest.jpg')
 
-  // useEffect(() => {
-  //   const newBackground = currentSongUrl ===
-  //     AprilComeSheWill
-  //     ? `url(${aprilBack})`
-  //     : `url(${coffeeBack})`
-  //   console.log('changing background to the following thing:', newBackground)
-  //   document.documentElement.style.setProperty('--background-cover', newBackground)
-  // }, [currentSongUrl])
-
   return (
     <div className='page-layout'>
       <AudioPlayer

@@ -70,8 +70,20 @@
     /* position: relative; */
     margin: -20px auto;
     /* border: 1px solid red; */
+    border-radius: 50px;
     user-select: none;
     pointer-events: none;
+    display: grid;
+    grid-template-areas:
+        "left-p right-p"
+        "left-mid right-mid"
+        "left-do right-do"
+    ;
+    /* grid-template-columns: repeat(3, 1fr); */
+    /* gap: 4rem; */
+    /* column-gap: 15rem; */
+    /* justify-content: center; */
+    /* align-items: center; */
     animation: spin 7s linear infinite;
     /* overflow: hidden; */
 }
@@ -81,6 +93,7 @@
     position: absolute;
     top: 0;
     left: 0;
+    grid-area: left-p;
     animation: left-up 1s forwards;
 }
 
@@ -88,6 +101,7 @@
     position: absolute;
     top: 0;
     right: 0;
+    grid-area: right-p;
     animation: right-up 1s forwards;
 }
 
@@ -95,6 +109,7 @@
     position: absolute;
     bottom: 0;
     left: 0;
+    grid-area: left-do;
     animation: left-down 1s forwards;
 }
 
@@ -102,6 +117,7 @@
     position: absolute;
     bottom: 0;
     right: 0;
+    grid-area: right-do;
     animation: right-down 1s forwards;
 }
 
@@ -110,20 +126,12 @@
     transform: scale(1.1);
 }
 
-
 .song-props img {
     --count: 4;
-    /* --count: 7 */
     pointer-events: fill;
-    /* position: absolute ; */
-    /* top: 50%; */
-    /* left: 50%; */
     width: 5.5rem;
     transform:
-        rotate(calc(360deg / var(--count) * var(--i))) 
-        translate(20px);
-
-    /* animation: follow 6s linear infinite; */
+        rotate(calc(360deg / var(--count) * var(--i))) translate(20px);
     animation-delay: calc(-6s / var(--count) * var(--i));
 }
 
@@ -171,31 +179,5 @@
 
     50% {
         transform: translate(10px, 10px);
-    }
-}
-
-
-
-@keyframes shake {
-
-    10%,
-    90% {
-        transform: translate3d(-1px, -1px, 0);
-    }
-
-    20%,
-    80% {
-        transform: translate3d(1px, 1px, 0);
-    }
-
-    30%,
-    50%,
-    70% {
-        transform: translate3d(-1px, -1px, 0);
-    }
-
-    40%,
-    60% {
-        transform: translate3d(1px, 1px, 0);
     }
 }
